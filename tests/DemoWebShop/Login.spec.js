@@ -22,3 +22,4 @@ test("valid login with register user", async({page})=>
     console.log("Sucessfull login ")
 
 })
+// Login test branch practice

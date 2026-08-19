@@ -1,0 +1,22 @@
+ 
+  [{
+    "emp1" : [
+    {
+    "url" : "https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index",
+    "empname": "abhishek",
+    "empLname" : "Ithape",
+    "eId" : "1001",
+    "empUsername" : "abhi@12",
+    "empPass": "abhi123",
+    "empConfpass" : "abhi123"
+    },
+    {
+        "empname": "rahul",
+        "empLname": "Patil",
+        "eId": "1002",
+        "empUsername": "rahul12",
+        "empPass": "rahul123",
+        "empConfpass": "rahul123"
+      }
+    ]
+  }]

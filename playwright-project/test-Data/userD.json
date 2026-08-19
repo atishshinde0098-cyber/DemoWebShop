@@ -1,0 +1,22 @@
+
+  {
+    "url": "https://demowebshop.tricentis.com/",
+
+    "validUser": 
+    {
+      "Firstname": "atish",
+      "Lastname": "shinde",
+      "Email": "atish98@gmail.com",
+      "Password": "atish@123",
+      "Confirmpassword": "atish@123"
+      
+    },
+
+    "user1": {
+      "Firstname": "ATISH",
+      "Lastname": "SHINDE",
+      "Email": "ATISH90@gmail.com",
+      "Password": "ATISH123",
+      "Confirmpassword": "ATISH123"
+    }
+  }
